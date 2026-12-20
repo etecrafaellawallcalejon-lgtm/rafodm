@@ -1,0 +1,6 @@
+{
+  "name": "ODM Gear Studio",
+  "description": "Suite profissional Unity 6.0 para ODM Gear com simulador de física 3D em tempo real, código C# aprimorado, ajuste de parâmetros e exportação em ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

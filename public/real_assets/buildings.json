@@ -1,0 +1,575 @@
+{
+  "buildings": {
+    "bakery": {
+      "name": "bakery",
+      "vertexCount": 1442,
+      "size": [
+        10.0,
+        9.43,
+        7.12
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 246,
+          "materialKey": "plaster"
+        },
+        {
+          "start": 246,
+          "count": 48,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 294,
+          "count": 2232,
+          "materialKey": "planks"
+        },
+        {
+          "start": 2526,
+          "count": 60,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 2586,
+          "count": 408,
+          "materialKey": "wood"
+        },
+        {
+          "start": 2994,
+          "count": 57,
+          "materialKey": "beam"
+        },
+        {
+          "start": 3051,
+          "count": 24,
+          "materialKey": "buildings"
+        }
+      ],
+      "bin": {
+        "posOff": 0,
+        "posLen": 17304,
+        "normOff": 17304,
+        "normLen": 17304,
+        "uvOff": 34608,
+        "uvLen": 11536,
+        "idxOff": 46144,
+        "idxLen": 6150,
+        "idxType": "u16"
+      }
+    },
+    "barrack": {
+      "name": "barrack",
+      "vertexCount": 1397,
+      "size": [
+        10.09,
+        10.25,
+        12.5
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 36,
+          "materialKey": "buildings"
+        },
+        {
+          "start": 36,
+          "count": 36,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 72,
+          "count": 2838,
+          "materialKey": "planks"
+        },
+        {
+          "start": 2910,
+          "count": 24,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 2934,
+          "count": 72,
+          "materialKey": "beam"
+        }
+      ],
+      "bin": {
+        "posOff": 52296,
+        "posLen": 16764,
+        "normOff": 69060,
+        "normLen": 16764,
+        "uvOff": 85824,
+        "uvLen": 11176,
+        "idxOff": 97000,
+        "idxLen": 6012,
+        "idxType": "u16"
+      }
+    },
+    "dom": {
+      "name": "dom",
+      "vertexCount": 1148,
+      "size": [
+        6.18,
+        7.81,
+        9.5
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 162,
+          "materialKey": "plaster"
+        },
+        {
+          "start": 162,
+          "count": 42,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 204,
+          "count": 2160,
+          "materialKey": "wood"
+        },
+        {
+          "start": 2364,
+          "count": 42,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 2406,
+          "count": 24,
+          "materialKey": "planks"
+        }
+      ],
+      "bin": {
+        "posOff": 103012,
+        "posLen": 13776,
+        "normOff": 116788,
+        "normLen": 13776,
+        "uvOff": 130564,
+        "uvLen": 9184,
+        "idxOff": 139748,
+        "idxLen": 4860,
+        "idxType": "u16"
+      }
+    },
+    "ironworks": {
+      "name": "ironworks",
+      "vertexCount": 1166,
+      "size": [
+        8.17,
+        7.07,
+        11.0
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 30,
+          "materialKey": "buildings_2"
+        },
+        {
+          "start": 30,
+          "count": 1140,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 1170,
+          "count": 174,
+          "materialKey": "wood"
+        },
+        {
+          "start": 1344,
+          "count": 726,
+          "materialKey": "roof_2"
+        }
+      ],
+      "bin": {
+        "posOff": 144608,
+        "posLen": 13992,
+        "normOff": 158600,
+        "normLen": 13992,
+        "uvOff": 172592,
+        "uvLen": 9328,
+        "idxOff": 181920,
+        "idxLen": 4140,
+        "idxType": "u16"
+      }
+    },
+    "marketpace": {
+      "name": "marketpace",
+      "vertexCount": 2128,
+      "size": [
+        10.0,
+        2.73,
+        9.82
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 168,
+          "materialKey": "planks"
+        },
+        {
+          "start": 168,
+          "count": 1632,
+          "materialKey": "thatch"
+        },
+        {
+          "start": 1800,
+          "count": 1560,
+          "materialKey": "wood"
+        }
+      ],
+      "bin": {
+        "posOff": 186060,
+        "posLen": 25536,
+        "normOff": 211596,
+        "normLen": 25536,
+        "uvOff": 237132,
+        "uvLen": 17024,
+        "idxOff": 254156,
+        "idxLen": 6720,
+        "idxType": "u16"
+      }
+    },
+    "quarry": {
+      "name": "quarry",
+      "vertexCount": 813,
+      "size": [
+        10.05,
+        6.73,
+        11.0
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 936,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 936,
+          "count": 1158,
+          "materialKey": "wood"
+        },
+        {
+          "start": 2094,
+          "count": 216,
+          "materialKey": "planks"
+        }
+      ],
+      "bin": {
+        "posOff": 260876,
+        "posLen": 9756,
+        "normOff": 270632,
+        "normLen": 9756,
+        "uvOff": 280388,
+        "uvLen": 6504,
+        "idxOff": 286892,
+        "idxLen": 4620,
+        "idxType": "u16"
+      }
+    },
+    "sawmill": {
+      "name": "sawmill",
+      "vertexCount": 396,
+      "size": [
+        10.5,
+        5.59,
+        9.38
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 336,
+          "materialKey": "planks"
+        },
+        {
+          "start": 336,
+          "count": 36,
+          "materialKey": "wood"
+        },
+        {
+          "start": 372,
+          "count": 444,
+          "materialKey": "beam"
+        },
+        {
+          "start": 816,
+          "count": 6,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 822,
+          "count": 24,
+          "materialKey": "bricks"
+        }
+      ],
+      "bin": {
+        "posOff": 291512,
+        "posLen": 4752,
+        "normOff": 296264,
+        "normLen": 4752,
+        "uvOff": 301016,
+        "uvLen": 3168,
+        "idxOff": 304184,
+        "idxLen": 1692,
+        "idxType": "u16"
+      }
+    },
+    "smith": {
+      "name": "smith",
+      "vertexCount": 1445,
+      "size": [
+        8.62,
+        5.15,
+        9.5
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 198,
+          "materialKey": "buildings_2"
+        },
+        {
+          "start": 198,
+          "count": 270,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 468,
+          "count": 27,
+          "materialKey": "wood"
+        },
+        {
+          "start": 495,
+          "count": 48,
+          "materialKey": "planks"
+        },
+        {
+          "start": 543,
+          "count": 2256,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 2799,
+          "count": 156,
+          "materialKey": "beam"
+        }
+      ],
+      "bin": {
+        "posOff": 305876,
+        "posLen": 17340,
+        "normOff": 323216,
+        "normLen": 17340,
+        "uvOff": 340556,
+        "uvLen": 11560,
+        "idxOff": 352116,
+        "idxLen": 5910,
+        "idxType": "u16"
+      }
+    },
+    "warehouse": {
+      "name": "warehouse",
+      "vertexCount": 958,
+      "size": [
+        9.17,
+        7.62,
+        12.0
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 348,
+          "materialKey": "buildings_3"
+        },
+        {
+          "start": 348,
+          "count": 1128,
+          "materialKey": "planks_2"
+        },
+        {
+          "start": 1476,
+          "count": 192,
+          "materialKey": "wood"
+        },
+        {
+          "start": 1668,
+          "count": 180,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 1848,
+          "count": 96,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 1944,
+          "count": 114,
+          "materialKey": "beam"
+        }
+      ],
+      "bin": {
+        "posOff": 358028,
+        "posLen": 11496,
+        "normOff": 369524,
+        "normLen": 11496,
+        "uvOff": 381020,
+        "uvLen": 7664,
+        "idxOff": 388684,
+        "idxLen": 4116,
+        "idxType": "u16"
+      }
+    },
+    "windmill": {
+      "name": "windmill",
+      "vertexCount": 594,
+      "size": [
+        11.14,
+        19.0,
+        13.31
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 96,
+          "materialKey": "plaster2"
+        },
+        {
+          "start": 96,
+          "count": 1020,
+          "materialKey": "wood"
+        },
+        {
+          "start": 1116,
+          "count": 102,
+          "materialKey": "planks"
+        },
+        {
+          "start": 1218,
+          "count": 24,
+          "materialKey": "thatch"
+        },
+        {
+          "start": 1242,
+          "count": 6,
+          "materialKey": "beam"
+        }
+      ],
+      "bin": {
+        "posOff": 392800,
+        "posLen": 7128,
+        "normOff": 399928,
+        "normLen": 7128,
+        "uvOff": 407056,
+        "uvLen": 4752,
+        "idxOff": 411808,
+        "idxLen": 2496,
+        "idxType": "u16"
+      }
+    },
+    "Great_Wall_01": {
+      "name": "Great_Wall_01",
+      "vertexCount": 80,
+      "size": [
+        86.43,
+        58.75,
+        255.0
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 168,
+          "materialKey": "bricks"
+        }
+      ],
+      "bin": {
+        "posOff": 414304,
+        "posLen": 960,
+        "normOff": 415264,
+        "normLen": 960,
+        "uvOff": 416224,
+        "uvLen": 640,
+        "idxOff": 416864,
+        "idxLen": 336,
+        "idxType": "u16"
+      }
+    },
+    "fan": {
+      "name": "fan",
+      "vertexCount": 147,
+      "size": [
+        8.0,
+        8.0,
+        1.18
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 90,
+          "materialKey": "wood"
+        },
+        {
+          "start": 90,
+          "count": 144,
+          "materialKey": "planks"
+        }
+      ],
+      "bin": {
+        "posOff": 417200,
+        "posLen": 1764,
+        "normOff": 418964,
+        "normLen": 1764,
+        "uvOff": 420728,
+        "uvLen": 1176,
+        "idxOff": 421904,
+        "idxLen": 468,
+        "idxType": "u16"
+      }
+    },
+    "detale.006": {
+      "name": "detale.006",
+      "vertexCount": 558,
+      "size": [
+        1.58,
+        5.0,
+        1.59
+      ],
+      "submeshes": [
+        {
+          "start": 0,
+          "count": 852,
+          "materialKey": "planks"
+        },
+        {
+          "start": 852,
+          "count": 132,
+          "materialKey": "wood"
+        },
+        {
+          "start": 984,
+          "count": 120,
+          "materialKey": "bricks"
+        },
+        {
+          "start": 1104,
+          "count": 48,
+          "materialKey": "roof_2"
+        },
+        {
+          "start": 1152,
+          "count": 6,
+          "materialKey": "beam"
+        }
+      ],
+      "bin": {
+        "posOff": 422372,
+        "posLen": 6696,
+        "normOff": 429068,
+        "normLen": 6696,
+        "uvOff": 435764,
+        "uvLen": 4464,
+        "idxOff": 440228,
+        "idxLen": 2316,
+        "idxType": "u16"
+      }
+    }
+  }
+}
